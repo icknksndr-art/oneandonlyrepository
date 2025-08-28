@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Контакти</title>
+    </head>
+<body>
+    <header>
+        <div>
+    <h1><strong>"Контактна інформація"</strong></h1>
+            <nav>
+                <ul>
+            <li><a href="index0.html">Головна</a></li>
+            <li><a href="about.html">Про автора</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div>
+    <main>
+    <h2>Зв'яжіться зі мною</h2>
+    <img src="c:\Users\Sasha\Desktop\image\bbce3c4e29bc6a6e4bebb29debe884c6.jpg" alt="Це я на фото">
+    <h2>Мої навички:</h2>
+    <ul>
+    <li>Email: <a href="mailto:bread@gmail.com">mailto:bread@gmail.com</a></li>   
+    <li>Телефон: <a href="tel:+3809912334567">+3809912334567</a></li>  
+    </ul>
+    <h2>Графік роботи</h2>
+    <ol>
+        <li>Понеділок - П'ятниця: 08:30-18:00</li>
+        <li>Вівторок - П'ятниця: 13:30-18:00</li>
+        <li>Субота: 11:40-18:00</li>
+        <li>Неділя: ВИХІДНИЙ</li>
+    </ol>
+     </main>
+     </div>
+     <footer>
+     <div>
+     <p>Всі права захищені (я надіюсь) і належать мені (я сумніваюсь), Асі in the big 2025</p>
+     </div>
+     </footer>
+</body>
+</html>
